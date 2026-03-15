@@ -9,7 +9,7 @@ export default function TabLayout() {
                 tabBarActiveTintColor: "#ff3b3b",
                 tabBarStyle: {
                     backgroundColor: "#0f0f0f",
-                    height: 95,
+                    height: 105,
                     borderTopWidth: 0
                 }
             }}
